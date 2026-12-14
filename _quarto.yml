@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - map.qmd
+    - nyc_parking_311.ipynb
+  resources:
+    - complaints_map.html
+    - images/*
+
+website:
+  title: "Traffic Agents & 311"
+  site-url: https://ssbannister.github.io/nyc-parking-311/
+  repo-url: https://github.com/ssbannister/nyc-parking-311
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+        icon: house-fill
+      - href: map.qmd
+        text: Map
+        icon: map-fill
+      - href: nyc_parking_311.ipynb
+        text: Notebook
+        icon: journal-code
+    right:
+      - icon: github
+        href: https://github.com/ssbannister/nyc-parking-311
+        aria-label: GitHub repository
+  page-footer:
+    left: >
+      Data: NYC Open Data · Parking Violations Issued (FY2025, FY2026) ·
+      311 Service Requests · DOF Parking Violation Codes · Police Precincts
+    right: "Stefanie Bannister · Hunter College · Fall 2026"
+
+format:
+  html:
+    theme:
+      light: [flatly, styles.scss]
+      dark: [darkly, styles.scss]
+    toc: true

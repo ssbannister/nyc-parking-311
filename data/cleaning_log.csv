@@ -1,0 +1,6 @@
+,tickets,share_%
+rows in,8148918,100.0
+dropped: unknown borough,1648,0.02
+dropped: unreadable time,1152,0.014
+dropped: issuer code 0,757,0.009
+rows out,8145361,99.956

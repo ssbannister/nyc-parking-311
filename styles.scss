@@ -1,0 +1,86 @@
+/*-- scss:defaults --*/
+$complaint-purple: #6a51a3;
+$complaint-deep:   #54278f;
+$ticket-red:       #d6604d;
+
+/*-- scss:rules --*/
+
+// ---- Title banner on the home page ----
+.hero {
+  background: linear-gradient(120deg, $complaint-deep 0%, $complaint-purple 45%, $ticket-red 100%);
+  color: #ffffff;
+  padding: 2.6rem 2.2rem 2.4rem;
+  border-radius: 14px;
+  margin: 1rem 0 2.2rem;
+}
+.hero h1.hero-title {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: clamp(1.7rem, 3.4vw, 2.5rem);
+  line-height: 1.2;
+  border-bottom: none;
+  margin: 0.3rem 0 0.9rem;
+}
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.85;
+  margin: 0;
+}
+.hero-lede {
+  font-size: 1.15rem;
+  max-width: 48rem;
+  opacity: 0.95;
+  margin-bottom: 1.4rem;
+}
+.hero .btn {
+  margin-top: 0.4rem;
+  font-weight: 600;
+}
+
+// ---- Three headline cards ----
+.feature-grid {
+  margin-bottom: 2.2rem;
+}
+.feature-card {
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 12px;
+  padding: 1.2rem 1.3rem;
+  background: rgba(127, 127, 127, 0.06);
+  h3 {
+    font-size: 1.15rem;
+    margin-top: 0.5rem;
+  }
+}
+.feature-icon {
+  font-size: 1.8rem;
+  color: #8c6bc8;
+}
+
+// ---- Roadmap list ----
+.roadmap ol li {
+  margin: 0.55rem 0;
+}
+
+// ---- Map preview image on the home page ----
+img.preview-img, .preview-img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18);
+  transition: box-shadow 0.2s ease;
+}
+img.preview-img:hover, .preview-img img:hover {
+  box-shadow: 0 4px 22px rgba(0, 0, 0, 0.3);
+}
+
+// ---- Full-height map window on the Map page ----
+.map-frame {
+  width: 100%;
+  height: calc(100vh - 230px);
+  min-height: 520px;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}

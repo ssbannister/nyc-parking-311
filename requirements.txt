@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+geopandas
+pyogrio
+matplotlib
+seaborn
+plotly
+nbformat
+folium
+xyzservices
+ipykernel
