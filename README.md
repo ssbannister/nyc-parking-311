@@ -1,12 +1,13 @@
 # A Case for Bringing Traffic Agents into the 311 Parking Complaint Chain of Response
 
 [![Website](https://img.shields.io/badge/Website-live-6a51a3?style=for-the-badge&logo=githubpages&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/)
-[![Map](https://img.shields.io/badge/Interactive-map-d6604d?style=for-the-badge&logo=leaflet&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/map.html)
-[![Notebook](https://img.shields.io/badge/Read%20the-notebook-54278f?style=for-the-badge&logo=jupyter&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/nyc_parking_311.html)
+[![Full analysis](https://img.shields.io/badge/Read%20the-full%20analysis-54278f?style=for-the-badge&logo=jupyter&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/nyc_parking_311.html)
 
 New Yorkers file hundreds of thousands of 311 complaints about illegal parking each year, and every one is routed to the NYPD. The workforce that writes nearly all of the city's parking tickets, **Traffic agents**, isn't part of that response. Using every human-issued parking ticket and every 311 parking complaint from 2025, this project maps **where and when complaints and enforcement don't meet**.
 
-[![Map preview](images/map_preview.png)](https://ssbannister.github.io/nyc-parking-311/map.html)
+[![NYC traffic enforcement](images/cover.jpg)](https://ssbannister.github.io/nyc-parking-311/)
+
+<sub>Cover photo: Metropolitan Transportation Authority, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via Wikimedia Commons</sub>
 
 ## Key findings
 
@@ -20,14 +21,11 @@ New Yorkers file hundreds of thousands of 311 complaints about illegal parking e
 ```
 nyc-parking-311/
 ├── nyc_parking_311.ipynb   ← the full analysis (run and saved with outputs)
-├── complaints_map.html     ← interactive folium map, saved by the notebook
 ├── data/                   ← small saved summaries the charts load from
 ├── images/
 │   └── map_preview.png
 ├── docs/                   ← the built website (GitHub Pages serves this)
 ├── _quarto.yml             ← website settings
-├── index.qmd               ← home page
-├── map.qmd                 ← map page
 ├── styles.scss             ← website styles
 ├── requirements.txt
 └── README.md
