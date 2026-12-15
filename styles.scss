@@ -84,3 +84,80 @@ img.preview-img:hover, .preview-img img:hover {
   border-radius: 10px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
 }
+// ---- Cover photo with the hook question (landing page) ----
+.cover {
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  border-radius: 14px;
+  min-height: 440px;
+  padding: 4.5rem 2.5rem 2.6rem;
+  margin: 1rem 0 0.4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.cover h1.hero-title {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+  line-height: 1.2;
+  max-width: 52rem;
+  border-bottom: none;
+  margin: 0.3rem 0 0.9rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+.cover .hero-lede {
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+}
+.cover .btn {
+  align-self: flex-start;
+  font-weight: 600;
+  margin-top: 0.4rem;
+}
+.photo-credit {
+  font-size: 0.78rem;
+  opacity: 0.7;
+  text-align: right;
+  margin: 0 0 1.8rem;
+}
+
+// ---- Quick-facts strip: four big numbers in a row ----
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 0 0 2.8rem;
+}
+.fact {
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  background: rgba(127, 127, 127, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.fact-num {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #7b5fc0;
+}
+.fact-label {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+@media (max-width: 900px) {
+  .facts { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) {
+  .facts { grid-template-columns: 1fr; }
+  .cover { min-height: 360px; padding: 3rem 1.4rem 2rem; }
+}
+// ---- Center the embedded charts on the landing page ----
+.column-screen-inset .plotly-graph-div,
+.column-screen-inset .cell-output-display > div {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}

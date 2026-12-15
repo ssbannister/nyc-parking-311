@@ -3,10 +3,8 @@ project:
   output-dir: docs
   render:
     - index.qmd
-    - map.qmd
     - nyc_parking_311.ipynb
   resources:
-    - complaints_map.html
     - images/*
 
 website:
@@ -18,11 +16,8 @@ website:
       - href: index.qmd
         text: Home
         icon: house-fill
-      - href: map.qmd
-        text: Map
-        icon: map-fill
       - href: nyc_parking_311.ipynb
-        text: Notebook
+        text: Full analysis
         icon: journal-code
     right:
       - icon: github

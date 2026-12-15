@@ -1,90 +1,118 @@
 ---
 pagetitle: "Traffic Agents & 311"
 toc: false
+notebook-links: false
 ---
 
-::: {.hero}
+::: {.cover .column-page style="background-image: linear-gradient(rgba(30, 12, 50, 0.55), rgba(30, 12, 50, 0.80)), url('images/cover.jpg');"}
 <p class="hero-kicker">NYC parking enforcement · 2025</p>
 
-# A Case for Bringing Traffic Agents into the 311 Parking Complaint Chain of Response {.hero-title}
+# NYC's enforcement agents write 8 million parking tickets a year. So why do most parking complaints end without one? {.hero-title}
 
-<p class="hero-lede">New Yorkers file hundreds of thousands of 311 complaints about illegal parking each year, and every one goes to the NYPD. The workforce that writes nearly all of the city's parking tickets, Traffic agents, isn't part of that response. This project maps where and when the two don't meet.</p>
+<p class="hero-lede">Every 311 parking complaint is sent to NYPD precinct officers, who write only a small share of the city's parking tickets. The workforce that writes almost all of them, Traffic agents, isn't part of the response. This project maps where and when complaints and enforcement don't meet.</p>
 
-[<i class="bi bi-map-fill"></i> Open the map](map.qmd){.btn .btn-light .btn-lg .me-2}
-[<i class="bi bi-journal-code"></i> Read the notebook](nyc_parking_311.ipynb){.btn .btn-outline-light .btn-lg}
+[Read the full analysis <i class="bi bi-arrow-right"></i>](nyc_parking_311.ipynb){.btn .btn-light .btn-lg}
 :::
 
-::: {.grid .feature-grid}
+<p class="photo-credit column-page">Cover photo: <a href="https://commons.wikimedia.org/wiki/File:NYC_Transit_Joins_NYPD_to_Ticket_Vehicles_Illegally_Parked_in_Bus_Lanes_(53397974730).jpg" target="_blank" rel="noopener">Metropolitan Transportation Authority</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener">CC BY 2.0</a>, via Wikimedia Commons</p>
 
-::: {.g-col-12 .g-col-md-4 .feature-card}
-<i class="bi bi-person-badge-fill feature-icon"></i>
+::: {.facts .column-page}
 
-### Who writes the tickets
-
-**Traffic agents wrote 97%** of the 8.1 million human-issued parking tickets in 2025. Police officers, who answer every 311 parking complaint, wrote 3%.
+::: {.fact}
+<span class="fact-num">97%</span>
+<span class="fact-label">of human-written parking tickets come from Traffic agents, not police officers</span>
 :::
 
-::: {.g-col-12 .g-col-md-4 .feature-card}
-<i class="bi bi-geo-alt-fill feature-icon"></i>
-
-### Where the gap is
-
-Complaints concentrate in **Brooklyn, Queens and the Bronx**, while tickets concentrate in Manhattan. Four precincts (**75, 76, 50 and 45**) rank high on complaints and low on enforcement.
+::: {.fact}
+<span class="fact-num">475,806</span>
+<span class="fact-label">311 complaints about illegal parking in 2025</span>
 :::
 
-::: {.g-col-12 .g-col-md-4 .feature-card}
-<i class="bi bi-clock-fill feature-icon"></i>
+::: {.fact}
+<span class="fact-num">23%</span>
+<span class="fact-label">of those complaints ended in a summons</span>
+:::
 
-### When the gap is
-
-Complaints stay steady into the evening and across the weekend, after agents' shifts end. **Saturday and Sunday evenings** have the most complaints and the least enforcement.
+::: {.fact}
+<span class="fact-num">6%</span>
+<span class="fact-label">of blocked-bike-lane complaints ended in a summons, the lowest of any parking complaint</span>
 :::
 
 :::
 
-## Inside the notebook
+## Who writes NYC's parking tickets?
 
-::: {.roadmap}
-1. **Cleaning and combining the parking ticket data.** Merge the FY2025 and FY2026 files, keep calendar 2025, keep only Traffic (T) and Police (P) tickets, normalize boroughs, and parse dates and times.
-2. **NYC parking enforcement: who writes the tickets, where they work, and when.** Precinct boundaries for an animated map, heatmaps of when tickets are issued, and a comparison of Traffic agents with Police officers.
-3. **The award ceremony.** The most prolific issuers in each violation category that residents can report to 311.
-4. **311 parking complaints: what they are and where they occur.** Which conditions residents report, where, and at what times.
-5. **The gap map: where are complaints high and tickets low?** Are Traffic agents working when complaints come in? Are Police officers meeting New Yorkers' needs?
+In 2025, NYC issued about **16 million** parking and camera tickets. Almost all came from two sources: automated **cameras** and **Traffic Enforcement Agents**, the NYPD's civilian parking-enforcement workforce. **Police officers** wrote less than 2%.
+
+::: {.column-screen-inset}
+{{< embed nyc_parking_311.ipynb#pie-agencies >}}
 :::
 
-## The map
+When a New Yorker reports a blocked hydrant or a car in the bike lane to **311**, the complaint goes to the local **police precinct**, not to Traffic agents.
 
-[![Interactive map of 311 parking complaints and human-issued tickets by NYPD precinct, 2025](images/map_preview.png){.preview-img fig-alt="Bivariate map of NYC police precincts colored by 311 parking complaints and parking tickets, with complaint hot spots"}](map.qmd)
+## What do residents report?
 
-Each precinct is colored by two measures at once: **311 parking complaints** (purple) and **human-issued tickets** (red). The outlined precincts have many complaints and few tickets. Switch on the heat layers to see where complaints cluster street by street, for the whole year or just weekend evenings.
+Residents' complaints and the city's enforcement focus on different things. **Blocked hydrants** are the most common complaint. **Blocked sidewalks** are 18% of complaints but less than 2% of matching tickets.
 
-## What the data shows
+::: {.column-screen-inset}
+{{< embed nyc_parking_311.ipynb#pie-complaints-tickets >}}
+:::
 
-**Who writes the tickets (Parts 2–3).** Traffic agents wrote 97% of human-issued parking tickets and won every award category, including all six violations residents report to 311.
+## Where is the gap?
 
-**What residents report (Part 4).** Blocked hydrants are the most common complaint (35%), followed by sign violations including bus stops and no standing (28%) and blocked sidewalks (18%). Complaints barely vary across the week: weekends are nearly as busy as weekdays.
+Complaints come mostly from the outer boroughs, while enforcement concentrates in Manhattan:
 
-**Where and when the gap is (Part 5):**
-
-- **Place:** Manhattan receives over 40% of human-issued tickets but generates less than 12% of parking complaints. Brooklyn and Queens generate more than 70% of complaints.
-- **Time:** Traffic agents work mostly weekday daytime shifts. Complaints continue every evening and weekend, and Saturday and Sunday evenings are the clearest gap.
-- **Police capacity:** Police write fewer parking tickets than residents file complaints in **139 of the week's 168 hours**.
-- **Outcomes:** Only **23%** of complaints end in a summons, and **56%** end with no result. Complaints closed as "gone on arrival" took a median of **2.5 hours**. Only 10% of blocked-sidewalk and 6% of blocked-bike-lane complaints ended in a summons.
-
-## Data
-
-| Dataset | Source | Used for |
+| Borough | Share of 311 parking complaints | Share of human-written tickets |
 |---|---|---|
-| Parking Violations Issued, FY2025 and FY2026 | NYC Open Data (`m5vz-tzqv`, `9mwx-gamw`) | Every T + P ticket issued in calendar 2025 |
-| 311 Service Requests | NYC Open Data (`erm2-nwe9`) | 2025 "Illegal Parking" complaints |
-| DOF Parking Violation Codes | NYC Open Data (`ncbg-6agr`) | Violation names and base fine amounts |
-| Police Precincts | NYC Open Data (`y76i-bdw7`) | Precinct boundaries |
+| Brooklyn | **41%** | 22% |
+| Queens | **30%** | 21% |
+| Bronx | 15% | 12% |
+| Manhattan | 12% | **42%** |
+| Staten Island | 3% | 2% |
 
-Fine values are fines **issued** at base amounts, not fines collected.
+Four precincts rank in the **top third citywide for complaints and the bottom third for tickets**: **75** (East New York), **76** (Red Hook / Carroll Gardens), **50** (Riverdale / Kingsbridge) and **45** (Throgs Neck / Co-op City).
 
-## Run it yourself
+## When is the gap?
 
-1. Download or clone the [GitHub repository](https://github.com/ssbannister/nyc-parking-311).
-2. Install the packages: `pip install -r requirements.txt`
-3. Open `nyc_parking_311.ipynb`. The `data/` folder holds every summary the charts need.
-4. To rebuild everything from scratch, set `RUN_API = True` and `REBUILD_CLEAN = True` in the settings cell. The notebook then downloads the full ticket and 311 data from NYC Open Data (several GB, about an hour) into `data_large/`.
+Complaints barely change across the week, and they stay steady into every evening and weekend. Enforcement doesn't. Each heatmap below compares an agency's tickets with residents' complaints, hour by hour. **Red means the agency writes fewer tickets than residents file complaints.**
+
+::: {.column-screen-inset}
+{{< embed nyc_parking_311.ipynb#heatmap-p-vs-t >}}
+:::
+
+- **Police officers** write fewer parking tickets than residents file complaints in **139 of the week's 168 hours**.
+- **Traffic agents** have capacity almost all week. Their gap is **Saturday and Sunday evenings**, after their shifts end.
+
+## What happens to a complaint today?
+
+When NYPD closes a 311 parking complaint, it records the outcome. **Only 23% end in a summons**, and **56% end with no result**: the car was gone, no violation was observed, or officers decided no action was needed. Complaints closed as "gone on arrival" took a median of **2.5 hours**.
+
+::: {.column-screen-inset}
+{{< embed nyc_parking_311.ipynb#bar-outcomes >}}
+:::
+
+The conditions that affect people **outside** cars fare worst. Only **10% of blocked-sidewalk** complaints and **6% of blocked-bike-lane** complaints ended in a summons, the lowest rates of any parking complaint.
+
+## What this means
+
+The city already has a workforce that specializes in parking enforcement. It just isn't connected to the people reporting the problems. The data points to three changes:
+
+1. **Route 311 parking complaints to Traffic agents**, starting in the precincts where complaints are high and enforcement is low.
+2. **Extend Traffic agent coverage into evenings and weekends**, when complaints continue and agents are off the street.
+3. **Prioritize blocked sidewalks, bike lanes and hydrants**, the complaints that affect pedestrians, cyclists and emergency access, and that currently fare worst.
+
+## About this project
+
+This analysis uses every human-written parking ticket and every 311 parking complaint from calendar 2025. The full notebook shows each step, from combining and cleaning the data to every chart.
+
+[<i class="bi bi-journal-code"></i> Read the full analysis](nyc_parking_311.ipynb){.btn .btn-primary .me-2}
+[<i class="bi bi-github"></i> View on GitHub](https://github.com/ssbannister/nyc-parking-311){.btn .btn-outline-primary}
+
+| Dataset | Source |
+|---|---|
+| Parking Violations Issued, FY2025 and FY2026 | NYC Open Data (`m5vz-tzqv`, `9mwx-gamw`) |
+| 311 Service Requests | NYC Open Data (`erm2-nwe9`) |
+| DOF Parking Violation Codes | NYC Open Data (`ncbg-6agr`) |
+| Police Precincts | NYC Open Data (`y76i-bdw7`) |
+
+Fine values are fines **issued** at base amounts, not fines collected. Tickets and complaints are compared by volume: most tickets are written on patrol, not in response to a complaint.
