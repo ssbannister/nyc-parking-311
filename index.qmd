@@ -7,9 +7,9 @@ notebook-links: false
 ::: {.cover .column-page style="background-image: linear-gradient(rgba(30, 12, 50, 0.55), rgba(30, 12, 50, 0.80)), url('images/cover.jpg');"}
 <p class="hero-kicker">NYC parking enforcement · 2025</p>
 
-# NYC's enforcement agents write 8 million parking tickets a year. So why do most parking complaints end without one? {.hero-title}
+# The Right People for the Job: Fixing NYC's Parking Complaint Response {.hero-title}
 
-<p class="hero-lede">Every 311 parking complaint is sent to NYPD precinct officers, who write only a small share of the city's parking tickets. The workforce that writes almost all of them, Traffic agents, isn't part of the response. This project maps where and when complaints and enforcement don't meet.</p>
+<p class="hero-lede">The city has enforcement capacity. The case for bringing Traffic Enforcement Agents into its 311 response for parking and bike-lane complaints.</p>
 
 [Read the full analysis <i class="bi bi-arrow-right"></i>](nyc_parking_311.ipynb){.btn .btn-light .btn-lg}
 :::
@@ -25,12 +25,12 @@ notebook-links: false
 
 ::: {.fact}
 <span class="fact-num">475,806</span>
-<span class="fact-label">311 complaints about illegal parking in 2025</span>
+<span class="fact-label">311 complaints about illegal parking in 2025, all routed to police officers</span>
 :::
 
 ::: {.fact}
 <span class="fact-num">23%</span>
-<span class="fact-label">of those complaints ended in a summons</span>
+<span class="fact-label">of those complaints actually ended in a summons</span>
 :::
 
 ::: {.fact}
@@ -42,17 +42,17 @@ notebook-links: false
 
 ## Who writes NYC's parking tickets?
 
-In 2025, NYC issued about **16 million** parking and camera tickets. Almost all came from two sources: automated **cameras** and **Traffic Enforcement Agents**, the NYPD's civilian parking-enforcement workforce. **Police officers** wrote less than 2%.
+In 2025, **NYC issued about 16 million parking and camera tickets.** Almost all came from two sources: automated cameras and Traffic Enforcement Agents, the NYPD's civilian parking-enforcement workforce. **Police officers wrote less than 2%.**
 
 ::: {.column-screen-inset}
 {{< embed nyc_parking_311.ipynb#pie-agencies >}}
 :::
 
-When a New Yorker reports a blocked hydrant or a car in the bike lane to **311**, the complaint goes to the local **police precinct**, not to Traffic agents.
+When a New Yorker reports a blocked hydrant or a car in the bike lane to 311, the complaint goes to the local police precinct, not to Traffic agents.
 
 ## What do residents report?
 
-Residents' complaints and the city's enforcement focus on different things. **Blocked hydrants** are the most common complaint. **Blocked sidewalks** are 18% of complaints but less than 2% of matching tickets.
+Residents' complaints and the city's enforcement focus on different things. Blocked hydrants are the most common complaint. Blocked sidewalks are 18% of complaints but less than 2% of matching tickets.
 
 ::: {.column-screen-inset}
 {{< embed nyc_parking_311.ipynb#pie-complaints-tickets >}}
@@ -70,7 +70,7 @@ Complaints come mostly from the outer boroughs, while enforcement concentrates i
 | Manhattan | 12% | **42%** |
 | Staten Island | 3% | 2% |
 
-Four precincts rank in the **top third citywide for complaints and the bottom third for tickets**: **75** (East New York), **76** (Red Hook / Carroll Gardens), **50** (Riverdale / Kingsbridge) and **45** (Throgs Neck / Co-op City).
+Four precincts rank in the top third citywide for complaints and the bottom third for tickets: 75 (East New York), 76 (Red Hook / Carroll Gardens), 50 (Riverdale / Kingsbridge) and 45 (Throgs Neck / Co-op City).
 
 ## When is the gap?
 
@@ -80,18 +80,18 @@ Complaints barely change across the week, and they stay steady into every evenin
 {{< embed nyc_parking_311.ipynb#heatmap-p-vs-t >}}
 :::
 
-- **Police officers** write fewer parking tickets than residents file complaints in **139 of the week's 168 hours**.
-- **Traffic agents** have capacity almost all week. Their gap is **Saturday and Sunday evenings**, after their shifts end.
+- **Police officers write fewer parking tickets than residents file complaints in 139 of the week's 168 hours**.
+- **Traffic agents** have capacity almost all week. Their gap is Saturday and Sunday evenings, after their shifts end.
 
 ## What happens to a complaint today?
 
-When NYPD closes a 311 parking complaint, it records the outcome. **Only 23% end in a summons**, and **56% end with no result**: the car was gone, no violation was observed, or officers decided no action was needed. Complaints closed as "gone on arrival" took a median of **2.5 hours**.
+When NYPD closes a 311 parking complaint, it records the outcome. **Only 23% end in a summons**, and **56% end with no result**: the car was gone, no violation was observed, or officers decided no action was needed. Complaints closed as "gone on arrival" took a median of 2.5 hours.
 
 ::: {.column-screen-inset}
 {{< embed nyc_parking_311.ipynb#bar-outcomes >}}
 :::
 
-The conditions that affect people **outside** cars fare worst. Only **10% of blocked-sidewalk** complaints and **6% of blocked-bike-lane** complaints ended in a summons, the lowest rates of any parking complaint.
+Under the current system, the conditions that affect people outside cars fare worst. **Only 10% of blocked-sidewalk** complaints and **6% of blocked-bike-lane** complaints ended in a summons, the lowest rates of any parking complaint.
 
 ## What this means
 
@@ -115,4 +115,6 @@ This analysis uses every human-written parking ticket and every 311 parking comp
 | DOF Parking Violation Codes | NYC Open Data (`ncbg-6agr`) |
 | Police Precincts | NYC Open Data (`y76i-bdw7`) |
 
-Fine values are fines **issued** at base amounts, not fines collected. Tickets and complaints are compared by volume: most tickets are written on patrol, not in response to a complaint.
+Fine values are fines issued at base amounts, not fines collected. Tickets and complaints are compared by volume: most tickets are written on patrol, not in response to a complaint.
+
+How this project was made: developed with guidance from Mehdi Pourpeikari Heris. Assistance from Claude, an AI model, which helped write the data-cleaning, analysis and visualization code and build this website. The research question, analytical decisions, interpretation and conclusions are the author's. All figures were verified against the source data.

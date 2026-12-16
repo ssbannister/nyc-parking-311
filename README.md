@@ -1,4 +1,4 @@
-# A Case for Bringing Traffic Agents into the 311 Parking Complaint Chain of Response
+# The Right People for the Job: Fixing NYC's Parking Complaint Response
 
 [![Website](https://img.shields.io/badge/Website-live-6a51a3?style=for-the-badge&logo=githubpages&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/)
 [![Full analysis](https://img.shields.io/badge/Read%20the-full%20analysis-54278f?style=for-the-badge&logo=jupyter&logoColor=white)](https://ssbannister.github.io/nyc-parking-311/nyc_parking_311.html)
@@ -67,3 +67,5 @@ Fine values are fines **issued** at base amounts, not fines collected.
 Stefanie Bannister · Final project, Statistics and Urban Data Analysis · Hunter College, Fall 2026
 
 Built with Python (pandas, GeoPandas, Plotly, folium, matplotlib, seaborn) and [Quarto](https://quarto.org).
+
+Developed with assistance from [Claude](https://www.anthropic.com/claude), an AI model made by Anthropic, which helped write the data-cleaning, analysis and visualization code and build the website. The research question, analytical decisions, interpretation and conclusions are the author's.
