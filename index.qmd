@@ -52,7 +52,7 @@ When a New Yorker reports a blocked hydrant or a car in the bike lane to 311, th
 
 ## What do residents report?
 
-Residents' complaints and the city's enforcement focus on different things. Blocked hydrants are the most common complaint. Blocked sidewalks are 18% of complaints but less than 2% of matching tickets.
+Residents' complaints and the city's enforcement focus on very different things. 59% of human-written tickets go to violations residents can't report to 311 as a parking complaint: street cleaning, meters and other routine violations. **Blocked sidewalks are 18% of complaints but just 0.6% of tickets, and bike lanes get 0.6% too.**
 
 ::: {.column-screen-inset}
 {{< embed nyc_parking_311.ipynb#pie-complaints-tickets >}}
